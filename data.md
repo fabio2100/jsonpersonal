@@ -2,7 +2,7 @@
 
 - **Nombre:** Fabio Squizzato
 - **Fecha de nacimiento:** 21/03/1991
-- **Teléfono:** +54 261 60171225
+- **Teléfono:** +54 261 6071225
 - **Email:** squizzato.fabio@gmail.com
 - **Dirección:** Mendoza, Argentina
 - **Sitio web:** https://resume-fabio.vercel.app
