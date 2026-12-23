@@ -56,7 +56,7 @@
         "AWS Lambda"
       ],
       "descripcion": [
-        "Creación de agentes de IA exclusivos para proyectos ya desarrollados usando typescript o python. Uso de skills y tools en agentes",
+        "Creación de agentes de IA exclusivos para proyectos ya desarrollados usando typescript o python. Uso de skills, tools y model context protocols (MCP) en agentes",
         "Código asistido por IA, vibe coding: Uso de modelos Gemini, Claude Sonnet y GPT",
         "Protocolo Dicom y PACS: Configuración servidor Dicom, lectura, visualización, envío de estudios",
         "Comprensión tipo de aplicaciones: monolíticas y microservicios",

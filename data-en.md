@@ -70,7 +70,7 @@ I am a graduate in Bioengineering, and I work in software development, mainly we
 - AJAX
 - SPA
 - Version control
-- Creation of dedicated AI agents for already developed projects using TypeScript or Python. Use of skills and tools in agents
+- Creation of dedicated AI agents for already developed projects using TypeScript or Python. Use of skills, tools and model context protocols (MCP) in agents
 
 ## Soft skills
 

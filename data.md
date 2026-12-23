@@ -70,7 +70,7 @@ Soy graduado en la carrera de Bioingeniería, y actualmente me dedico al desarro
 - AJAX
 - SPA
 - Versionados
-- Creación de agentes de IA exclusivos para proyectos ya desarrollados usando typescript o python. Uso de skills y tools en agentes
+- Creación de agentes de IA exclusivos para proyectos ya desarrollados usando typescript o python. Uso de skills, tools y model context protocols (MPC) en agentes
 
 ## Softskills
 
