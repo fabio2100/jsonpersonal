@@ -133,6 +133,12 @@ I am a graduate in Bioengineering, and I work in software development, mainly we
 
 # Portfolio
 
+## Greater Mendoza bus monitor
+- **Technologies:** NextJS, React, TypeScript
+- **Project:** https://mendotrananalisis.vercel.app/
+- **Repository:** https://github.com/fabio2100/mendotrananalisis
+- **Description:** App that visualizes the position of buses in Greater Mendoza using data provided by Mendotran, monitoring the stops that match the end of the routes of the different services. Data is updated every 10 seconds.
+
 ## NBA season 2026/27 predictor
 - **Technologies:** TypeScript, React, MongoDB, NextJS
 - **Project:** https://nbapredictor-indol.vercel.app/

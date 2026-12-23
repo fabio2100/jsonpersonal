@@ -235,6 +235,17 @@
   "portfolio": {
     "titulo": "Portfolio",
     "lista": [
+      {
+        "nombre": "Monitor de colectivos del Gran Mendoza",
+        "tecnologias": ["NextJS", "React", "TypeScript"],
+        "urls": [
+          {
+            "urlProyecto": "https://mendotrananalisis.vercel.app/",
+            "urlRepositorio": "https://github.com/fabio2100/mendotrananalisis"
+          }
+        ],
+        "descripcion": "App que permite visualizar la posición de colectivos del Gran Mendoza usando los datos provistos por Mendotran y monitoreando las paradas que coinciden con los fin de recorridos de los distintos servicios. Actualiza datos cada 10 segundos."
+      },
        {
         "nombre": "Pronosticador de resultados de la temporada 2026/27 de la NBA",
         "tecnologias": ["TypeScript", "React", "MongoDB","NextJS"],

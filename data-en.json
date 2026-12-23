@@ -236,6 +236,17 @@
     "titulo": "Portfolio",
     "lista": [
       {
+        "nombre": "Greater Mendoza bus monitor",
+        "tecnologias": ["NextJS", "React", "TypeScript"],
+        "urls": [
+          {
+            "urlProyecto": "https://mendotrananalisis.vercel.app/",
+            "urlRepositorio": "https://github.com/fabio2100/mendotrananalisis"
+          }
+        ],
+        "descripcion": "App that visualizes the position of buses in Greater Mendoza using data provided by Mendotran, monitoring the stops that match the end of the routes of the different services. Data is updated every 10 seconds."
+      },
+      {
         "nombre": "NBA season 2026/27 predictor",
         "tecnologias": ["TypeScript", "React", "MongoDB", "NextJS"],
         "urls": [

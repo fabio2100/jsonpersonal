@@ -133,6 +133,12 @@ Soy graduado en la carrera de Bioingeniería, y actualmente me dedico al desarro
 
 # Portfolio
 
+## Monitor de colectivos del Gran Mendoza
+- **Tecnologías:** NextJS, React, TypeScript
+- **Proyecto:** https://mendotrananalisis.vercel.app/
+- **Repositorio:** https://github.com/fabio2100/mendotrananalisis
+- **Descripción:** App que permite visualizar la posición de colectivos del Gran Mendoza usando los datos provistos por Mendotran y monitoreando las paradas que coinciden con los fin de recorridos de los distintos servicios. Actualiza datos cada 10 segundos.
+
 ## Pronosticador de resultados de la temporada 2026/27 de la NBA
 - **Tecnologías:** TypeScript, React, MongoDB, NextJS
 - **Proyecto:** https://nbapredictor-indol.vercel.app/
