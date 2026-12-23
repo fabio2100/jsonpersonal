@@ -130,6 +130,11 @@
         "url": "https://verify.skilljar.com/c/jirvi99p6z7a"
       },
       {
+        "nombre": "Claude Platform 101",
+        "lugar": "Anthropic Academy",
+        "url": "https://academy.claude.com/badges/c8824c16-34ef-452b-b1d6-b3c62d75eba6"
+      },
+      {
         "nombre": "Diplomatura en base de datos",
         "lugar": "UTN BA - Centro de E Learning",
         "url": "https://sceu.frba.utn.edu.ar/e-learning/detalle/diplomatura/1294/diplomatura-en-bases-de-datos"
@@ -433,7 +438,7 @@
             "urlLaNacionDiario": "https://www.lanacion.com.ar/sociedad/inteligencia-artificial-nueva-aliada-cancer-mama-nid2311640/"
           }
         ],
-        "descripcion": "Proyecto presentado como trabajo final para la carrera de Bioingería. El mismo permite realizar un análisis de mamografías brindando un rápido diagnóstico. El proyecto resultó ganador entre más de 3000 de proyectos en la categoría 'Emprendendores e innovadores' del concurso nacional de innovaciones organizado por el Ministerio de Ciecia y Tecnología de la República Argentina."
+        "descripcion": "Proyecto presentado como trabajo final para la carrera de Bioingeniería. El mismo permite realizar un análisis de mamografías brindando un rápido diagnóstico. El proyecto resultó ganador entre más de 3000 de proyectos en la categoría 'Emprendedores e innovadores' del concurso nacional de innovaciones organizado por el Ministerio de Ciencia y Tecnología de la República Argentina."
       },
       {
         "nombre": "Calculadora de la Transformada de Fourier",

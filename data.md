@@ -94,6 +94,7 @@ Soy graduado en la carrera de Bioingeniería, y actualmente me dedico al desarro
 
 - **Claude 101** - Anthropic Academy - https://verify.skilljar.com/c/fmf3m25hogct
 - **Claude Code 101** - Anthropic Academy - https://verify.skilljar.com/c/jirvi99p6z7a
+- **Claude Platform 101** - Anthropic Academy - https://academy.claude.com/badges/c8824c16-34ef-452b-b1d6-b3c62d75eba6
 - **Diplomatura en base de datos** - UTN BA - Centro de E Learning - https://sceu.frba.utn.edu.ar/e-learning/detalle/diplomatura/1294/diplomatura-en-bases-de-datos
 - **Aprende React** - Codeacademy - https://www.codecademy.com/learn/react-101
 - **Java Intermedio Oracle Sun** - UTN Academias Mendoza - https://academiasutnmza.com/java-intermedio/
@@ -237,7 +238,7 @@ Soy graduado en la carrera de Bioingeniería, y actualmente me dedico al desarro
 - **Mincyt:** https://www.innovar.mincyt.gob.ar/docs/ganadores2019-innovar.pdf
 - **Argentina.gob.ar:** https://www.argentina.gob.ar/noticias/en-su-15deg-aniversario-innovar-premio-al-talento-argentino
 - **La Nación:** https://www.lanacion.com.ar/sociedad/inteligencia-artificial-nueva-aliada-cancer-mama-nid2311640/
-- **Descripción:** Proyecto presentado como trabajo final para la carrera de Bioingería. El mismo permite realizar un análisis de mamografías brindando un rápido diagnóstico. El proyecto resultó ganador entre más de 3000 de proyectos en la categoría 'Emprendendores e innovadores' del concurso nacional de innovaciones organizado por el Ministerio de Ciecia y Tecnología de la República Argentina.
+- **Descripción:** Proyecto presentado como trabajo final para la carrera de Bioingeniería. El mismo permite realizar un análisis de mamografías brindando un rápido diagnóstico. El proyecto resultó ganador entre más de 3000 de proyectos en la categoría 'Emprendedores e innovadores' del concurso nacional de innovaciones organizado por el Ministerio de Ciencia y Tecnología de la República Argentina.
 
 ## Calculadora de la Transformada de Fourier
 - **Tecnologías:** Matlab

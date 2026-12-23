@@ -94,6 +94,7 @@ I am a graduate in Bioengineering, and I work in software development, mainly we
 
 - **Claude 101** - Anthropic Academy - https://verify.skilljar.com/c/fmf3m25hogct
 - **Claude Code 101** - Anthropic Academy - https://verify.skilljar.com/c/jirvi99p6z7a
+- **Claude Platform 101** - Anthropic Academy - https://academy.claude.com/badges/c8824c16-34ef-452b-b1d6-b3c62d75eba6
 - **Database Diploma** - UTN BA - E-Learning Center - https://sceu.frba.utn.edu.ar/e-learning/detalle/diplomatura/1294/diplomatura-en-bases-de-datos
 - **Learn React** - Codecademy - https://www.codecademy.com/learn/react-101
 - **Java Intermediate Oracle Sun** - UTN Academias Mendoza - https://academiasutnmza.com/java-intermedio/
