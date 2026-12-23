@@ -29,6 +29,7 @@ Soy graduado en la carrera de Bioingeniería, y actualmente me dedico al desarro
 ## Hardskills y tecnologías manejadas
 
 ### Lista
+- Agentes de IA
 - Claude: Fable, Opus, Sonnet, Haiku
 - gpt models: Codex
 - Gemini
@@ -68,6 +69,7 @@ Soy graduado en la carrera de Bioingeniería, y actualmente me dedico al desarro
 - AJAX
 - SPA
 - Versionados
+- Creación de agentes de IA exclusivos para proyectos ya desarrollados usando typescript o python. Uso de skills y tools en agentes
 
 ## Softskills
 

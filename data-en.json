@@ -28,6 +28,7 @@
     "hardSkills": {
       "titulo": "Hard skills and technologies",
       "lista": [
+        "AI Agents",
         "Claude: Fable, Opus, Sonnet, Haiku",
         "gpt models: Codex",
         "Gemini",
@@ -54,6 +55,7 @@
         "AWS Lambda"
       ],
       "descripcion": [
+        "Creation of dedicated AI agents for already developed projects using TypeScript or Python. Use of skills and tools in agents",
         "AI-assisted coding, vibe coding: Use of Gemini, Claude Sonnet and GPT models",
         "DICOM and PACS Protocol: DICOM server configuration, reading, visualization, sending studies",
         "Understanding of application types: monolithic and microservices",

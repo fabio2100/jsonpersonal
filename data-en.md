@@ -29,6 +29,7 @@ I am a graduate in Bioengineering, and I work in software development, mainly we
 ## Hard skills and technologies
 
 ### List
+- AI Agents
 - Claude: Fable, Opus, Sonnet, Haiku
 - gpt models: Codex
 - Gemini
@@ -68,6 +69,7 @@ I am a graduate in Bioengineering, and I work in software development, mainly we
 - AJAX
 - SPA
 - Version control
+- Creation of dedicated AI agents for already developed projects using TypeScript or Python. Use of skills and tools in agents
 
 ## Soft skills
 
