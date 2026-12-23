@@ -31,6 +31,7 @@ I am a graduate in Bioengineering, and I work in software development, mainly we
 ### List
 - AI Agents
 - Claude: Fable, Opus, Sonnet, Haiku
+- Claude Platform
 - gpt models: Codex
 - Gemini
 - GitHub Copilot

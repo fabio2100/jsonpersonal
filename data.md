@@ -31,6 +31,7 @@ Soy graduado en la carrera de Bioingeniería, y actualmente me dedico al desarro
 ### Lista
 - Agentes de IA
 - Claude: Fable, Opus, Sonnet, Haiku
+- Claude Platform
 - gpt models: Codex
 - Gemini
 - GitHub Copilot
